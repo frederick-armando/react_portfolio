@@ -36,6 +36,12 @@ import '../styles/Accessibility.css';
 // System versions source of truth for the Changelog
 const changelogData = [
   {
+    version: '2.6.0',
+    date: '2026-10-30',
+    noteFr: "Intégration d'ascii-reveal pour l'animation de révélation des contenus à chaque changement d'onglet (content hidden pendant l'animation, affiché après achèvement). Optimisation du délai de chargement.",
+    noteEn: "Integrated ascii-reveal for content reveal animation on every tab switch (content hidden during animation, shown after completion). Reduced loading delay.",
+  },
+  {
     version: '2.5.2',
     date: '2026-08-07',
     noteFr: "Renumérotation de l'historique des versions (refonte React ancrée en 2.0.0). Ajout d'une entrée indexable pour les études de cas 'Coming Soon' afin d'éviter les trous d'information pour les assistants IA, et publication de design.md et design-summary.md (Design System rendu public).",
@@ -192,7 +198,7 @@ export default function DesignSystem({ isModal = false }) {
   const { language } = useLanguage();
   const { theme } = useTheme();
   const navigate = useNavigate();
-  const currentVersion = __APP_VERSION__ || '2.5.2';
+  const currentVersion = __APP_VERSION__ || '2.6.0';
 
   // Modal swipe-down drag state
   const [translateY, setTranslateY] = useState(0);

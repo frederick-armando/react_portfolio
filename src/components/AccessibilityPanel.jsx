@@ -326,7 +326,7 @@ export default function AccessibilityPanel({
               }}
               onClick={onClose}
             >
-              v{__APP_VERSION__ || '2.5.2'}
+              v{__APP_VERSION__ || '2.6.0'}
             </Link>
           </div>
 
